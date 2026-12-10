@@ -1,0 +1,232 @@
+/* =====================================
+   MARYS LENCERÍA CR
+   DISEÑO RESPONSIVE
+===================================== */
+
+/* TABLETS Y PANTALLAS MEDIANAS */
+
+@media (max-width: 1000px) {
+
+    .header-container {
+        gap: 15px;
+    }
+
+    .nav {
+        gap: 15px;
+    }
+
+    .nav a {
+        font-size: 11px;
+    }
+
+    .logo-image {
+        width: 140px;
+    }
+
+    .product-grid {
+        gap: 18px;
+    }
+
+    .product-image {
+        height: 320px;
+    }
+
+    .collection-image {
+        height: 280px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULARES Y TABLETS PEQUEÑAS */
+
+@media (max-width: 768px) {
+
+    .section {
+        padding: 70px 0;
+    }
+
+    .header-container {
+        min-height: 78px;
+        flex-wrap: wrap;
+        position: relative;
+    }
+
+    .logo-image {
+        width: 135px;
+        max-height: 65px;
+    }
+
+    .menu-toggle {
+        display: block;
+        order: 3;
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .cart-link {
+        margin-left: auto;
+        font-size: 12px;
+    }
+
+    .nav {
+        display: none;
+        order: 4;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 10px 0 18px;
+        border-top: 1px solid var(--borde);
+    }
+
+    .nav.active {
+        display: flex;
+    }
+
+    .nav a {
+        padding: 12px;
+        text-align: center;
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 530px;
+    }
+
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .hero-overlay {
+        background: rgba(35, 12, 20, .60);
+    }
+
+    .collection-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .collection-image {
+        height: 250px;
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-image {
+        height: 300px;
+    }
+
+    .benefits-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+    }
+
+    .promo-banner {
+        min-height: 400px;
+    }
+
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: 90%;
+    }
+
+    .section {
+        padding: 55px 0;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+
+    .hero h1 {
+        font-size: 47px;
+    }
+
+    .hero-content > p:not(.hero-subtitle) {
+        font-size: 13px;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .brand-message {
+        padding: 65px 20px;
+    }
+
+    .brand-message h2 {
+        font-size: 37px;
+    }
+
+    .collection-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .collection-image {
+        height: 300px;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .product-image {
+        height: 390px;
+    }
+
+    .product-info {
+        padding: 18px;
+    }
+
+    .promo-banner {
+        min-height: 380px;
+    }
+
+    .promo-content h2 {
+        font-size: 43px;
+    }
+
+    .collection-break {
+        padding: 70px 20px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-logo-image {
+        width: 160px;
+    }
+
+    .footer-bottom {
+        font-size: 9px;
+    }
+
+    .whatsapp-button {
+        right: 14px;
+        bottom: 14px;
+        font-size: 11px;
+        padding: 12px 17px;
+    }
+}

@@ -1,0 +1,352 @@
+/* =========================================
+   MARYS LENCERÍA CR
+   CARRITO Y FINALIZAR COMPRA
+========================================= */
+
+/* CONTENEDOR */
+
+.cart-container,
+.checkout-container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 55px auto;
+}
+
+/* TÍTULOS */
+
+.cart-container h1,
+.checkout-container h1 {
+    text-align: center;
+    color: var(--borgona);
+    margin-bottom: 35px;
+}
+
+/* PRODUCTOS DEL CARRITO */
+
+#cart-items {
+    display: flex;
+    flex-direction: column;
+}
+
+.cart-item {
+    display: grid;
+    grid-template-columns: 120px 1fr auto;
+    align-items: center;
+    gap: 25px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+.cart-item img {
+    width: 120px;
+    height: 140px;
+    object-fit: cover;
+    background: var(--rosa);
+}
+
+.cart-item h3 {
+    font-family: var(--titulo);
+    font-size: 24px;
+    color: var(--borgona);
+    margin-bottom: 8px;
+}
+
+.cart-item p {
+    color: var(--gris);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.cart-item strong {
+    color: var(--vino);
+}
+
+/* CANTIDADES */
+
+.cart-item input {
+    width: 75px;
+    padding: 9px;
+    border: 1px solid var(--borde);
+    text-align: center;
+    margin-top: 8px;
+}
+
+/* BOTÓN ELIMINAR */
+
+.btn-remove,
+.remove-item {
+    background: transparent;
+    border: none;
+    color: var(--vino);
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: var(--transicion);
+}
+
+.btn-remove:hover,
+.remove-item:hover {
+    color: var(--rosa-empolvado);
+}
+
+/* CARRITO VACÍO */
+
+.empty-cart {
+    text-align: center;
+    padding: 55px 20px;
+    background: var(--rosa);
+    color: var(--borgona);
+}
+
+.empty-cart h2 {
+    margin-bottom: 15px;
+}
+
+.empty-cart p {
+    color: var(--gris);
+    margin-bottom: 25px;
+}
+
+/* RESUMEN DE COMPRA */
+
+.cart-summary {
+    width: 100%;
+    max-width: 430px;
+    margin: 35px 0 35px auto;
+    padding: 30px;
+    background: var(--rosa);
+    border: 1px solid var(--borde);
+}
+
+.cart-summary h2,
+.cart-summary h3 {
+    color: var(--borgona);
+    margin-bottom: 20px;
+}
+
+.cart-summary p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 12px;
+    color: var(--cafe);
+    font-size: 13px;
+}
+
+.cart-summary strong {
+    color: var(--vino);
+}
+
+.cart-summary hr {
+    border-color: var(--borde);
+    margin: 18px 0;
+}
+
+#cart-subtotal,
+#cart-total {
+    font-weight: 700;
+    color: var(--vino);
+}
+
+.cart-summary .btn-primary {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* BOTÓN SEGUIR COMPRANDO */
+
+.continue-shopping {
+    display: inline-block;
+    color: var(--vino);
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 15px;
+    transition: var(--transicion);
+}
+
+.continue-shopping:hover {
+    color: var(--rosa-empolvado);
+}
+
+/* FINALIZAR COMPRA */
+
+.checkout-container {
+    display: block;
+}
+
+.checkout-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.checkout-form {
+    background: var(--blanco-puro);
+    border: 1px solid var(--borde);
+    padding: 30px;
+}
+
+.checkout-form h2 {
+    font-size: 29px;
+    color: var(--borgona);
+    margin-bottom: 22px;
+}
+
+.checkout-form .form-group {
+    margin-bottom: 18px;
+}
+
+.checkout-form label {
+    display: block;
+    color: var(--borgona);
+    margin-bottom: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.checkout-form input,
+.checkout-form select,
+.checkout-form textarea {
+    width: 100%;
+    padding: 13px;
+    background: white;
+    border: 1px solid var(--borde);
+    font-size: 12px;
+}
+
+.checkout-form input:focus,
+.checkout-form select:focus,
+.checkout-form textarea:focus {
+    border-color: var(--vino);
+    outline: none;
+}
+
+.checkout-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.checkout-form .btn-primary {
+    width: 100%;
+    margin-top: 15px;
+}
+
+/* RESUMEN DEL PEDIDO */
+
+.checkout-summary {
+    background: var(--rosa);
+    border: 1px solid var(--borde);
+    padding: 25px;
+}
+
+.checkout-summary h2,
+.checkout-summary h3 {
+    color: var(--borgona);
+    margin-bottom: 20px;
+}
+
+.checkout-summary p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 12px;
+    font-size: 12px;
+}
+
+.checkout-summary strong {
+    color: var(--vino);
+}
+
+/* MÉTODOS DE PAGO */
+
+.payment-method {
+    padding: 15px;
+    border: 1px solid var(--borde);
+    background: var(--blanco);
+    margin-bottom: 12px;
+}
+
+.payment-method label {
+    cursor: pointer;
+}
+
+.payment-method input {
+    width: auto;
+    margin-right: 8px;
+}
+
+/* MENSAJES */
+
+.cart-message,
+.checkout-message {
+    padding: 15px;
+    margin: 15px 0;
+    background: var(--rosa);
+    color: var(--borgona);
+    font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .cart-container,
+    .checkout-container {
+        width: 92%;
+        margin: 35px auto;
+    }
+
+    .cart-item {
+        grid-template-columns: 85px 1fr;
+        gap: 15px;
+    }
+
+    .cart-item img {
+        width: 85px;
+        height: 110px;
+    }
+
+    .cart-item h3 {
+        font-size: 20px;
+    }
+
+    .checkout-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .checkout-form {
+        padding: 20px;
+    }
+
+    .cart-summary {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .cart-item {
+        grid-template-columns: 75px 1fr;
+        gap: 12px;
+    }
+
+    .cart-item img {
+        width: 75px;
+        height: 100px;
+    }
+
+    .cart-item h3 {
+        font-size: 18px;
+    }
+
+    .cart-summary,
+    .checkout-summary {
+        padding: 20px;
+    }
+
+    .checkout-form {
+        padding: 17px;
+    }
+}
