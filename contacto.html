@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | MARYS LENCERÍA CR</title>
+    <meta name="description" content="Comunícate con MARYS LENCERÍA CR. Estamos para ayudarte con tus pedidos, consultas y compras de lencería femenina.">
+    <meta name="theme-color" content="#481D2B">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="container header-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-text">MARYS</span>
+                <span class="logo-subtitle">LENCERÍA CR</span>
+            </a>
+
+            <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+
+            <nav class="nav">
+                <a href="index.html">INICIO</a>
+                <a href="tienda.html">TIENDA</a>
+                <a href="ofertas.html">OFERTAS</a>
+                <a href="nosotros.html">NOSOTROS</a>
+                <a href="contacto.html" class="active">CONTACTO</a>
+            </nav>
+
+            <a href="carrito.html" class="cart-link" aria-label="Ver carrito">
+                ♡ <span id="cart-count">0</span>
+            </a>
+
+        </div>
+    </header>
+
+
+    <main>
+
+        <!-- BANNER -->
+        <section class="page-banner">
+
+            <div class="container">
+
+                <span class="section-subtitle">ESTAMOS PARA TI</span>
+
+                <h1>Hablemos.</h1>
+
+                <p>
+                    Será un placer ayudarte a encontrar tu próxima favorita.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section class="contact-section section-padding">
+
+            <div class="container">
+
+                <div class="section-heading">
+
+                    <span class="section-subtitle">CONTÁCTANOS</span>
+
+                    <h2>¿En qué podemos ayudarte?</h2>
+
+                    <p>
+                        Escríbenos si tienes preguntas sobre productos,
+                        tallas, disponibilidad o pedidos.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <!-- INFORMACIÓN -->
+                    <div class="contact-info">
+
+                        <h2>Nos encanta saber de ti.</h2>
+
+                        <p>
+                            Estamos disponibles para atender tus consultas
+                            y acompañarte durante tu experiencia de compra.
+                        </p>
+
+
+                        <div class="contact-item">
+
+                            <span class="contact-icon">♡</span>
+
+                            <div>
+                                <h3>WhatsApp</h3>
+
+                                <a href="https://wa.me/50663638746"
+                                   target="_blank"
+                                   rel="noopener">
+                                    6363-8746
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <span class="contact-icon">✧</span>
+
+                            <div>
+                                <h3>Instagram</h3>
+
+                                <a href="https://www.instagram.com/marys.lenceria.cr/"
+                                   target="_blank"
+                                   rel="noopener">
+                                    @marys.lenceria.cr
+                                </a>
+                            </div>
+
+                        </div>
+
+
+                        <div class="contact-item">
+
+                            <span class="contact-icon">♡</span>
+
+                            <div>
+                                <h3>Ubicación</h3>
+                                <p>Costa Rica</p>
+                            </div>
+
+                        </div>
+
+
+                        <a href="https://wa.me/50663638746?text=Hola%2C%20MARYS%20LENCER%C3%8DA%20CR.%20Tengo%20una%20consulta."
+                           class="btn-primary contact-whatsapp"
+                           target="_blank"
+                           rel="noopener">
+                            ESCRIBIR POR WHATSAPP
+                        </a>
+
+                    </div>
+
+
+                    <!-- FORMULARIO -->
+                    <div class="contact-form-container">
+
+                        <h2>Envíanos un mensaje</h2>
+
+                        <form id="contact-form">
+
+                            <div class="form-group">
+                                <label for="contact-name">Nombre completo</label>
+
+                                <input
+                                    type="text"
+                                    id="contact-name"
+                                    name="nombre"
+                                    placeholder="Tu nombre"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="contact-phone">Teléfono</label>
+
+                                <input
+                                    type="tel"
+                                    id="contact-phone"
+                                    name="telefono"
+                                    placeholder="Tu número de teléfono"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="contact-email">Correo electrónico</label>
+
+                                <input
+                                    type="email"
+                                    id="contact-email"
+                                    name="correo"
+                                    placeholder="tucorreo@ejemplo.com"
+                                    required
+                                >
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="contact-subject">Motivo de consulta</label>
+
+                                <select
+                                    id="contact-subject"
+                                    name="motivo"
+                                    required
+                                >
+                                    <option value="">Selecciona una opción</option>
+                                    <option value="Consulta sobre productos">Consulta sobre productos</option>
+                                    <option value="Disponibilidad y tallas">Disponibilidad y tallas</option>
+                                    <option value="Estado de mi pedido">Estado de mi pedido</option>
+                                    <option value="Envíos y pagos">Envíos y pagos</option>
+                                    <option value="Otra consulta">Otra consulta</option>
+                                </select>
+                            </div>
+
+
+                            <div class="form-group">
+                                <label for="contact-message">Mensaje</label>
+
+                                <textarea
+                                    id="contact-message"
+                                    name="mensaje"
+                                    rows="5"
+                                    placeholder="Escribe tu consulta..."
+                                    required
+                                ></textarea>
+                            </div>
+
+
+                            <button type="submit" class="btn-primary">
+                                ENVIAR MENSAJE
+                            </button>
+
+                            <p class="form-note">
+                                Al enviar, se abrirá WhatsApp con tu mensaje
+                                preparado para que puedas enviarlo.
+                            </p>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- MENSAJE FINAL -->
+        <section class="final-message">
+
+            <div class="container">
+
+                <span class="section-subtitle">MARYS LENCERÍA CR</span>
+
+                <h2>Tu confianza es nuestra inspiración.</h2>
+
+                <a href="tienda.html" class="btn-primary">
+                    VISITAR LA TIENDA
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-grid">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <span class="logo-text">MARYS</span>
+                    <span class="logo-subtitle">LENCERÍA CR</span>
+                </a>
+
+                <p>
+                    Lencería femenina para mujeres que celebran
+                    su esencia, sensualidad y confianza.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Explorar</h3>
+
+                <a href="index.html">Inicio</a>
+                <a href="tienda.html">Tienda</a>
+                <a href="ofertas.html">Ofertas</a>
+                <a href="nosotros.html">Nosotros</a>
+                <a href="contacto.html">Contacto</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <h3>Información</h3>
+
+                <a href="politicas/compras.html">Políticas de compra</a>
+                <a href="politicas/envios.html">Envíos</a>
+                <a href="politicas/pagos.html">Métodos de pago</a>
+                <a href="politicas/cambios-devoluciones.html">Cambios y devoluciones</a>
+                <a href="politicas/privacidad.html">Privacidad</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contáctanos</h3>
+
+                <p>Costa Rica</p>
+
+                <a href="https://wa.me/50663638746"
+                   target="_blank"
+                   rel="noopener">
+                    WhatsApp: 6363-8746
+                </a>
+
+                <a href="https://www.instagram.com/marys.lenceria.cr/"
+                   target="_blank"
+                   rel="noopener">
+                    Instagram
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>© 2026 MARYS LENCERÍA CR. Todos los derechos reservados.</p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/50663638746"
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp
+    </a>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/carrito.js"></script>
+    <script src="js/main.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const formulario = document.getElementById("contact-form");
+
+            formulario.addEventListener("submit", function (event) {
+
+                event.preventDefault();
+
+                const nombre = document.getElementById("contact-name").value.trim();
+                const telefono = document.getElementById("contact-phone").value.trim();
+                const correo = document.getElementById("contact-email").value.trim();
+                const motivo = document.getElementById("contact-subject").value;
+                const mensaje = document.getElementById("contact-message").value.trim();
+
+                const texto = `
+Hola, MARYS LENCERÍA CR. 💗
+
+Me gustaría realizar una consulta.
+
+Nombre: ${nombre}
+Teléfono: ${telefono}
+Correo: ${correo}
+Motivo: ${motivo}
+
+Mensaje:
+${mensaje}
+                `;
+
+                const enlace = "https://wa.me/50663638746?text=" + encodeURIComponent(texto);
+
+                window.open(enlace, "_blank");
+
+            });
+
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MARYS LENCERÍA CR | Elegancia, sensualidad y confianza</title>
+
+    <meta name="description" content="Descubre MARYS LENCERÍA CR. Lencería femenina para sentirte segura, elegante y hermosa. Envíos a todo Costa Rica.">
+    <meta name="theme-color" content="#481D2B">
+
+    <link rel="icon" href="img/logo/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container header-container">
+
+        <a href="index.html" class="logo">
+            <img src="img/logo/logo-marys.png"
+                 alt="MARYS LENCERÍA CR"
+                 class="logo-image">
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Abrir menú"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="nav main-nav" id="mainNav">
+            <a href="index.html">Inicio</a>
+            <a href="#colecciones">Colecciones</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+
+        <a href="carrito.html" class="cart-link">
+            ♡ Mi carrito <b id="cartCount">0</b>
+        </a>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- BANNER 1: OFERTAS -->
+    <section class="visual-banner offers-banner">
+
+        <img class="visual-banner-image"
+             src="img/banners/banner-ofertas.jpg"
+             alt="Ofertas especiales de MARYS LENCERÍA CR">
+
+        <div class="visual-banner-shade"></div>
+
+        <div class="visual-banner-content">
+            <p class="banner-eyebrow">UN DETALLE PARA TI</p>
+
+            <h1>Tu esencia merece brillar.</h1>
+
+            <p>
+                Encuentra ese diseño especial que te hace sentir
+                única, hermosa y segura.
+            </p>
+
+            <a href="#productos" class="btn btn-light">
+                DESCUBRIR OFERTAS
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- MENSAJE DE MARCA -->
+    <section class="brand-message section" id="nosotros">
+        <div class="container">
+
+            <p class="eyebrow">DESDE 2017</p>
+
+            <h2>
+                Más que lencería,
+                <em>una forma de sentirte especial.</em>
+            </h2>
+
+            <p>
+                En MARYS LENCERÍA CR creemos que la confianza
+                comienza contigo. Cada prenda es una invitación
+                a celebrar tu feminidad, tu esencia y tu belleza.
+            </p>
+
+        </div>
+    </section>
+
+
+   <!-- COLECCIONES -->
+<section class="collections section" id="colecciones">
+    <div class="container">
+
+        <p class="eyebrow">ENCUENTRA TU ESTILO</p>
+
+        <h2 class="section-title">
+            Nuestras <em>colecciones</em>
+        </h2>
+
+        <p class="section-description">
+            Encuentra el diseño perfecto para ti.
+        </p>
+
+        <div class="collection-grid">
+
+            <!-- CONJUNTOS -->
+            <button class="collection-card" data-category="conjuntos">
+
+                <div class="collection-image">
+                    <img src="img/productos/producto30.jpg"
+                         alt="Set Rojo Arnés y Ligas"
+                         loading="lazy">
+                </div>
+
+                <span>01</span>
+                <strong>Conjuntos</strong>
+                <small>DESCUBRIR COLECCIÓN →</small>
+
+            </button>
+
+            <!-- BABYDOLLS -->
+            <button class="collection-card" data-category="babydolls">
+
+                <div class="collection-image">
+                    <img src="img/productos/producto29.jpg"
+                         alt="Babydoll Rubí Malla"
+                         loading="lazy">
+                </div>
+
+                <span>02</span>
+                <strong>Babydolls</strong>
+                <small>DESCUBRIR COLECCIÓN →</small>
+
+            </button>
+
+            <!-- BODIES -->
+            <button class="collection-card" data-category="bodies">
+
+                <div class="collection-image">
+                    <img src="img/productos/producto23.jpg"
+                         alt="Teddy Índigo Profundo"
+                         loading="lazy">
+                </div>
+
+                <span>03</span>
+                <strong>Bodies</strong>
+                <small>DESCUBRIR COLECCIÓN →</small>
+
+            </button>
+
+        </div>
+    </div>
+</section>
+
+    <!-- CATÁLOGO -->
+    <section class="products section" id="productos">
+        <div class="container">
+
+            <p class="eyebrow">DESCUBRE NUESTRAS PRENDAS</p>
+
+            <h2 class="section-title">
+                Nuestras <em>prendas</em>
+            </h2>
+
+            <p class="section-description">
+                Diseños que celebran tu feminidad.
+            </p>
+
+            <div class="catalog-tools">
+
+                <div class="filter-list" id="productFilters">
+
+                    <button class="filter-btn active" data-filter="todos">
+                        TODOS
+                    </button>
+
+                    <button class="filter-btn" data-filter="babydolls">
+                        BABYDOLLS
+                    </button>
+
+                    <button class="filter-btn" data-filter="bodies">
+                        BODIES
+                    </button>
+
+                    <button class="filter-btn" data-filter="conjuntos">
+                        CONJUNTOS
+                    </button>
+
+                    <button class="filter-btn" data-filter="batas">
+                        BATAS
+                    </button>
+
+                </div>
+
+                <div class="search-box">
+                    <input type="search"
+                           id="productSearch"
+                           placeholder="Buscar una prenda..."
+                           aria-label="Buscar productos">
+                </div>
+
+            </div>
+
+            <p id="productCount" class="product-count">
+                30 productos disponibles
+            </p>
+
+            <div class="product-grid"
+                 id="productGrid"
+                 aria-live="polite">
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- BANNER 2: NUEVA COLECCIÓN -->
+    <section class="visual-banner collection-banner">
+
+        <img class="visual-banner-image"
+             src="img/banners/banner-principal.jpg"
+             alt="Nueva colección MARYS LENCERÍA CR">
+
+        <div class="visual-banner-shade"></div>
+
+        <div class="visual-banner-content">
+            <p class="banner-eyebrow">MARYS LENCERÍA CR</p>
+
+            <h2>La belleza de <em>sentirte tú.</em></h2>
+
+            <p>
+                Nuevos diseños, detalles delicados y prendas
+                pensadas para celebrar tu belleza.
+            </p>
+
+            <a href="#productos" class="btn btn-light">
+                DESCUBRIR COLECCIÓN
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- BANNER 3: BLACK FRIDAY -->
+    <section class="visual-banner black-friday-banner">
+
+        <img class="visual-banner-image"
+             src="img/banners/banner-black-friday.jpg"
+             alt="Promociones Black Friday MARYS LENCERÍA CR">
+
+        <div class="visual-banner-shade"></div>
+
+        <div class="visual-banner-content">
+            <p class="banner-eyebrow">EDICIÓN ESPECIAL</p>
+
+            <h2>Black Friday</h2>
+
+            <p>
+                Descubre nuestras prendas y encuentra
+                tus diseños favoritos.
+            </p>
+
+            <a href="#productos" class="btn btn-gold">
+                VER PRODUCTOS
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- BENEFICIOS -->
+    <section class="benefits section">
+        <div class="container benefits-grid">
+
+            <article class="benefit">
+                <span class="benefit-icon">♡</span>
+                <h3>Hecho para ti</h3>
+                <p>Diseños que celebran tu feminidad.</p>
+            </article>
+
+            <article class="benefit">
+                <span class="benefit-icon">✧</span>
+                <h3>Atención personalizada</h3>
+                <p>Estamos para ayudarte a elegir.</p>
+            </article>
+
+            <article class="benefit">
+                <span class="benefit-icon">♧</span>
+                <h3>Envíos nacionales</h3>
+                <p>Enviamos a todo Costa Rica.</p>
+            </article>
+
+        </div>
+    </section>
+
+
+    <!-- MENSAJE FINAL -->
+    <section class="final-message">
+        <div class="container">
+
+            <p class="eyebrow">MARYS LENCERÍA CR</p>
+
+            <h2>
+                Tu belleza. Tu esencia.
+                Tu confianza.
+            </h2>
+
+            <a href="#productos" class="btn btn-light">
+                EXPLORAR TIENDA
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer" id="contacto">
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="brand-footer">
+                <img src="img/logo/logo-marys.png"
+                     alt="MARYS LENCERÍA CR"
+                     class="footer-logo-image">
+            </a>
+
+            <p>
+                Lencería para celebrar tu feminidad,
+                tu esencia y tu confianza.
+            </p>
+
+        </div>
+
+        <div class="footer-column">
+            <h3>Explorar</h3>
+            <a href="index.html">Inicio</a>
+            <a href="#colecciones">Colecciones</a>
+            <a href="#productos">Productos</a>
+            <a href="#nosotros">Nosotros</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Información</h3>
+            <a href="politicas.html">Políticas de compra</a>
+            <a href="envios.html">Envíos</a>
+            <a href="devoluciones.html">Cambios y devoluciones</a>
+            <a href="carrito.html">Mi carrito</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contáctanos</h3>
+
+            <a href="https://wa.me/50663638746"
+               target="_blank"
+               rel="noopener">
+                WhatsApp
+            </a>
+
+            <a href="https://www.instagram.com/marys.lenceria.cr/"
+               target="_blank"
+               rel="noopener">
+                Instagram
+            </a>
+
+            <a href="https://www.facebook.com/"
+               target="_blank"
+               rel="noopener">
+                Facebook
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 MARYS LENCERÍA CR. Todos los derechos reservados.</p>
+        <p>Elegancia, sensualidad y confianza.</p>
+    </div>
+
+</footer>
+
+
+<!-- BOTÓN FLOTANTE DE WHATSAPP -->
+<a href="https://wa.me/50663638746"
+   class="whatsapp-button"
+   target="_blank"
+   rel="noopener"
+   aria-label="Contactar por WhatsApp">
+    WhatsApp
+</a>
+
+
+<!-- JAVASCRIPT -->
+<script src="js/productos.js"></script>
+<script src="js/carrito.js"></script>
+<script src="js/main.js"></script>
+<script src="js/galeria.js"></script>
+
+
+<script>
+
+/* ==========================================
+   CATÁLOGO DE PRODUCTOS
+   ========================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const grid = document.getElementById("productGrid");
+    const search = document.getElementById("productSearch");
+    const filters = document.getElementById("productFilters");
+    const count = document.getElementById("productCount");
+
+    if (!grid || typeof PRODUCTOS === "undefined") {
+        console.error("No se pudo cargar el catálogo de productos.");
+        return;
+    }
+
+    let categoriaActual = "todos";
+
+    function precioCRC(precio) {
+        return new Intl.NumberFormat("es-CR", {
+            style: "currency",
+            currency: "CRC",
+            maximumFractionDigits: 0
+        }).format(precio);
+    }
+
+
+    /* CREAR TARJETA DE PRODUCTO */
+    function crearTarjeta(producto, indice) {
+
+        const card = document.createElement("article");
+        card.className = "product-card";
+
+        /*
+         * Identificador del producto.
+         * Se utiliza para conectar la tarjeta con su galería.
+         */
+        card.dataset.productId = String(producto.id);
+
+
+        /* IMAGEN PRINCIPAL */
+        const picture = document.createElement("div");
+        picture.className = "product-photo product-image";
+
+        const img = document.createElement("img");
+        img.src = producto.imagen;
+        img.alt = producto.nombre;
+        img.loading = "lazy";
+
+        img.onerror = function () {
+
+            this.style.display = "none";
+
+            picture.classList.add("photo-fallback");
+
+            if (!picture.querySelector(".fallback-text")) {
+                const fallback = document.createElement("span");
+                fallback.className = "fallback-text";
+                fallback.textContent = "MARYS";
+                picture.appendChild(fallback);
+            }
+
+        };
+
+        picture.appendChild(img);
+
+
+        /* ETIQUETA */
+        const tag = document.createElement("span");
+        tag.className = "product-tag product-label";
+        tag.textContent = producto.etiqueta || "NUEVA COLECCIÓN";
+
+        picture.appendChild(tag);
+
+
+        /* INFORMACIÓN */
+        const body = document.createElement("div");
+        body.className = "product-info";
+
+
+        /* REFERENCIA */
+        const reference = document.createElement("span");
+        reference.className = "product-reference";
+
+        reference.textContent =
+            "PRODUCTO " + String(indice + 1).padStart(2, "0");
+
+
+        /* NOMBRE */
+        const name = document.createElement("h3");
+        name.textContent = producto.nombre;
+
+
+        /* DESCRIPCIÓN */
+        const description = document.createElement("p");
+        description.className = "product-description";
+        description.textContent = producto.descripcion;
+
+
+        /* COLOR */
+        const color = document.createElement("small");
+        color.className = "product-color";
+        color.textContent = "Color: " + producto.color;
+
+
+        /* PRECIO */
+        const price = document.createElement("div");
+        price.className = "price-row";
+
+        const currentPrice = document.createElement("strong");
+        currentPrice.textContent = precioCRC(producto.precio);
+
+        price.appendChild(currentPrice);
+
+        if (producto.anterior) {
+
+            const oldPrice = document.createElement("del");
+            oldPrice.textContent = precioCRC(producto.anterior);
+
+            price.appendChild(oldPrice);
+
+        }
+
+
+        /* BOTÓN VER MÁS FOTOS */
+        const galleryButton = document.createElement("button");
+
+        galleryButton.type = "button";
+        galleryButton.className = "btn-gallery";
+
+        galleryButton.textContent = "VER MÁS FOTOS";
+
+        galleryButton.dataset.productId = String(producto.id);
+
+        galleryButton.setAttribute(
+            "aria-label",
+            "Ver más fotografías de " + producto.nombre
+        );
+
+        galleryButton.addEventListener("click", function () {
+
+            if (typeof abrirGaleria === "function") {
+
+                abrirGaleria(producto.id);
+
+            } else {
+
+                document.dispatchEvent(
+                    new CustomEvent("abrirGaleriaProducto", {
+                        detail: {
+                            productoId: producto.id
+                        }
+                    })
+                );
+
+            }
+
+        });
+
+
+        /* TALLAS */
+        const label = document.createElement("label");
+        label.textContent = "Selecciona tu talla";
+
+        const select = document.createElement("select");
+        select.className = "size-select";
+
+        select.setAttribute(
+            "aria-label",
+            "Talla para " + producto.nombre
+        );
+
+        const placeholder = document.createElement("option");
+
+        placeholder.value = "";
+        placeholder.textContent = "Elegir talla";
+        placeholder.disabled = true;
+        placeholder.selected = true;
+
+        select.appendChild(placeholder);
+
+        producto.tallas.forEach(function (talla) {
+
+            const option = document.createElement("option");
+
+            option.value = talla;
+            option.textContent = talla;
+
+            select.appendChild(option);
+
+        });
+
+
+        /* AGREGAR AL CARRITO */
+        const addButton = document.createElement("button");
+
+        addButton.type = "button";
+        addButton.className = "btn btn-add";
+        addButton.textContent = "AGREGAR AL CARRITO";
+
+        addButton.addEventListener("click", function () {
+
+            if (!select.value) {
+
+                alert("Selecciona una talla antes de agregar el producto.");
+
+                select.focus();
+
+                return;
+
+            }
+
+            if (typeof agregarAlCarrito !== "function") {
+
+                alert("El carrito todavía no está configurado.");
+
+                return;
+
+            }
+
+            agregarAlCarrito(producto.id, select.value);
+
+        });
+
+
+        /* ORDEN DE LOS ELEMENTOS */
+        body.append(
+            reference,
+            name,
+            description,
+            color,
+            price,
+            galleryButton,
+            label,
+            select,
+            addButton
+        );
+
+        card.append(picture, body);
+
+        return card;
+
+    }
+
+
+    /* MOSTRAR PRODUCTOS */
+    function renderProductos() {
+
+        const busqueda = search.value.trim().toLocaleLowerCase("es");
+
+        const filtrados = PRODUCTOS.filter(function (producto) {
+
+            const coincideCategoria =
+                categoriaActual === "todos" ||
+                producto.categoria === categoriaActual;
+
+            const texto = (
+                producto.nombre + " " +
+                producto.descripcion + " " +
+                producto.color
+            ).toLocaleLowerCase("es");
+
+            return coincideCategoria && texto.includes(busqueda);
+
+        });
+
+        grid.innerHTML = "";
+
+        count.textContent =
+            filtrados.length + " productos encontrados";
+
+        if (filtrados.length === 0) {
+
+            const message = document.createElement("p");
+
+            message.className = "no-results";
+
+            message.textContent =
+                "No encontramos productos con esa búsqueda.";
+
+            grid.appendChild(message);
+
+            return;
+
+        }
+
+        filtrados.forEach(function (producto) {
+
+            /*
+             * El índice corresponde a la posición original
+             * del producto dentro del catálogo.
+             */
+            const indice = PRODUCTOS.indexOf(producto);
+
+            grid.appendChild(crearTarjeta(producto, indice));
+
+        });
+
+    }
+
+
+    /* FILTROS */
+    filters.addEventListener("click", function (event) {
+
+        const button = event.target.closest("[data-filter]");
+
+        if (!button) return;
+
+        categoriaActual = button.dataset.filter;
+
+        filters.querySelectorAll("[data-filter]").forEach(function (btn) {
+
+            btn.classList.toggle("active", btn === button);
+
+        });
+
+        renderProductos();
+
+    });
+
+
+    /* BUSCADOR */
+    search.addEventListener("input", renderProductos);
+
+
+    /* COLECCIONES */
+    document.querySelectorAll("[data-category]").forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            categoriaActual = button.dataset.category;
+
+            filters.querySelectorAll("[data-filter]").forEach(function (btn) {
+
+                btn.classList.toggle(
+                    "active",
+                    btn.dataset.filter === categoriaActual
+                );
+
+            });
+
+            renderProductos();
+
+            document.getElementById("productos").scrollIntoView({
+                behavior: "smooth"
+            });
+
+        });
+
+    });
+
+
+    /* CARGAR CATÁLOGO */
+    renderProductos();
+
+    console.log(
+        "MARYS LENCERÍA CR: " +
+        PRODUCTOS.length +
+        " productos cargados."
+    );
+
+});
+
+
+/* ==========================================
+   MENÚ PARA CELULARES
+   ========================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuToggle = document.getElementById("menuToggle");
+    const mainNav = document.getElementById("mainNav");
+
+    if (!menuToggle || !mainNav) return;
+
+    menuToggle.addEventListener("click", function () {
+
+        const abierto = mainNav.classList.toggle("active");
+
+        menuToggle.setAttribute("aria-expanded", abierto);
+
+        menuToggle.setAttribute(
+            "aria-label",
+            abierto ? "Cerrar menú" : "Abrir menú"
+        );
+
+    });
+
+
+    mainNav.querySelectorAll("a").forEach(function (link) {
+
+        link.addEventListener("click", function () {
+
+            mainNav.classList.remove("active");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
